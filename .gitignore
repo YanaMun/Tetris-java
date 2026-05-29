@@ -1,0 +1,16 @@
+/out/
+/target/
+*.class
+
+.DS_Store
+
+.idea/
+*.iml
+/shelf/
+/workspace.xml
+/httpRequests/
+/queries/
+/dataSources/
+/dataSources.local.xml
+
+highscore.json
